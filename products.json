@@ -1,0 +1,22 @@
+{ 
+    "products": [
+            {
+                "id": 1,
+                "name": "Dog",
+                "price": 20,
+                "image": "https://phunugioi.com/wp-content/uploads/2020/08/hinh-nen-desktop-chu-cho-con-xinh-xan.jpg"
+            },
+            {
+                "id": 2,
+                "name": "Cat",
+                "price": 10,
+                "image": "https://khoinguonsangtao.vn/wp-content/uploads/2022/08/hinh-anh-meo-cute-doi-mat-to-tron-den-lay-de-thuong.jpg"
+            },
+            {
+                "id": 3,
+                "name": "Mouse",
+                "price": 9,
+                "image": "https://aodaitailoc.com/wp-content/uploads/2022/12/hinh-anh-nen-12-con-giap-hot-tiktok-9.jpg"
+            }
+    ]
+}
